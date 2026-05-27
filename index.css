@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Hanken Grotesk", sans-serif;
+
+  --color-brand-primary: #1d4ed8;
+  --color-brand-secondary: #0284c7;
+  --color-brand-tertiary: #0f172a;
+  
+  --color-surface-bg: #f8fafc;
+  --color-surface-card: #ffffff;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  50% { transform: translateY(-8px) scale(1.02); }
+}
+
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.85; transform: scale(1.03); }
+}
+
+@keyframes gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 3s ease-in-out infinite;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(226, 232, 240, 0.7);
+}
+
+.ai-gradient {
+  background: linear-gradient(135deg, #0f172a 0%, #1e40af 35%, #0284c7 70%, #38bdf8 100%);
+  background-size: 200% 200%;
+  animation: gradient-shift 12s ease infinite;
+}
+
+.ai-gradient-text {
+  background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 40%, #0284c7 75%, #06b6d2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-blue-cool {
+  background: linear-gradient(135deg, #091e3a 0%, #2f80ed 50%, #2d9cdb 100%);
+}
+
